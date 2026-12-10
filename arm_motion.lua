@@ -1,4 +1,4 @@
--- IK script based on official tutorial found here: https://manual.coppeliarobotics.com/en/inverseKinematicsTutorial.htm
+-- IK script elements based heavily on official tutorial found here: https://manual.coppeliarobotics.com/en/inverseKinematicsTutorial.htm
 function sysCall_init()
     sim = require('sim')
     simIK = require('simIK')
